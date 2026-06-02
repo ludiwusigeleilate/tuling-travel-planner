@@ -1,0 +1,39 @@
+# === 环境变量 & 密钥 ===
+.env
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === 虚拟环境 ===
+venv/
+.venv/
+env/
+.env.local
+
+# === IDE & 编辑器 ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === 操作系统 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 上传文件（生产环境由外部存储管理） ===
+static/uploads/*
+!static/uploads/.gitkeep
+
+# === Claude Code 本地配置 ===
+.claude/settings.local.json
+
+# === 日志 ===
+*.log
